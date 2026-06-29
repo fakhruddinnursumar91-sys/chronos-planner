@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0A0800"/>
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#C9A84C" stroke-width="6" stroke-dasharray="28 16" opacity="0.7"/>
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#7A6030" stroke-width="2" opacity="0.35"/>
+  <!-- Hour marks -->
+  <line x1="256" y1="70"  x2="256" y2="98"  stroke="#C9A84C" stroke-width="7" stroke-linecap="round"/>
+  <line x1="256" y1="414" x2="256" y2="442" stroke="#C9A84C" stroke-width="7" stroke-linecap="round"/>
+  <line x1="70"  y1="256" x2="98"  y2="256" stroke="#C9A84C" stroke-width="7" stroke-linecap="round"/>
+  <line x1="414" y1="256" x2="442" y2="256" stroke="#C9A84C" stroke-width="7" stroke-linecap="round"/>
+  <!-- Diagonal marks -->
+  <line x1="144" y1="110" x2="158" y2="134" stroke="#7A6030" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <line x1="368" y1="110" x2="354" y2="134" stroke="#7A6030" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <line x1="110" y1="368" x2="134" y2="354" stroke="#7A6030" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <line x1="402" y1="368" x2="378" y2="354" stroke="#7A6030" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- Main logo polygon (hourglass) -->
+  <polygon points="256,112 310,200 298,200 298,312 214,312 214,200 202,200" fill="#C9A84C"/>
+  <!-- Bottom triangle accent -->
+  <polygon points="214,312 298,312 282,390 230,390" fill="#E8C96D" opacity="0.65"/>
+  <!-- Inner glow ring -->
+  <circle cx="256" cy="256" r="28" fill="#0A0800" stroke="#C9A84C" stroke-width="2"/>
+  <!-- Center gem -->
+  <circle cx="256" cy="256" r="16" fill="#E8C96D"/>
+  <circle cx="256" cy="256" r="7"  fill="#0A0800"/>
+  <circle cx="250" cy="250" r="4"  fill="#E8C96D" opacity="0.7"/>
+  <!-- Decorative corner ornaments -->
+  <path d="M80,80 L100,80 L80,100 Z" fill="#C9A84C" opacity="0.2"/>
+  <path d="M432,80 L412,80 L432,100 Z" fill="#C9A84C" opacity="0.2"/>
+  <path d="M80,432 L100,432 L80,412 Z" fill="#C9A84C" opacity="0.2"/>
+  <path d="M432,432 L412,432 L432,412 Z" fill="#C9A84C" opacity="0.2"/>
+</svg>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Chronos — Install Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --gold: #C9A84C; --gold-light: #E8C96D; --bg: #070600;
+    --card: #120F02; --border: rgba(201,168,76,0.2);
+    --text: #F5ECD7; --text-dim: #8A7A55;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:'DM Sans',sans-serif; padding:24px 20px 48px; max-width:480px; margin:0 auto; }
+  h1 { font-family:'Playfair Display',serif; font-size:28px; color:var(--gold); margin-bottom:4px; }
+  .sub { color:var(--text-dim); font-size:13px; margin-bottom:32px; }
+  .section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; margin-bottom:16px; }
+  .section-title { font-size:11px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--gold); margin-bottom:16px; display:flex; align-items:center; gap:8px; }
+  .section-title::after { content:''; flex:1; height:1px; background:var(--border); }
+  .step { display:flex; gap:14px; margin-bottom:16px; align-items:flex-start; }
+  .step-num { width:28px; height:28px; border-radius:50%; background:rgba(201,168,76,0.12); border:1px solid var(--gold); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; color:var(--gold); flex-shrink:0; }
+  .step-text { font-size:14px; line-height:1.5; color:var(--text-dim); }
+  .step-text strong { color:var(--text); }
+  .badge { display:inline-flex; align-items:center; padding:4px 10px; border-radius:20px; background:rgba(201,168,76,0.12); border:1px solid rgba(201,168,76,0.3); color:var(--gold); font-size:11px; font-weight:700; margin:2px; }
+  .open-btn { display:block; width:100%; padding:16px; background:linear-gradient(135deg,var(--gold),var(--gold-light)); color:#0A0800; border:none; border-radius:12px; font-size:15px; font-weight:700; text-align:center; text-decoration:none; margin-top:24px; cursor:pointer; }
+  .feature-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .feature { background:rgba(201,168,76,0.05); border:1px solid rgba(201,168,76,0.1); border-radius:10px; padding:12px; text-align:center; }
+  .feature-icon { font-size:22px; margin-bottom:6px; }
+  .feature-name { font-size:11px; font-weight:600; color:var(--text-dim); }
+  .note { background:rgba(201,168,76,0.06); border-left:3px solid var(--gold); border-radius:0 8px 8px 0; padding:12px 14px; font-size:12px; color:var(--text-dim); line-height:1.5; margin-top:12px; }
+</style>
+</head>
+<body>
+
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+  <svg width="44" height="44" viewBox="0 0 192 192">
+    <rect width="192" height="192" rx="42" fill="#0A0800"/>
+    <circle cx="96" cy="96" r="78" fill="none" stroke="#C9A84C" stroke-width="3" stroke-dasharray="14 8" opacity="0.7"/>
+    <polygon points="96,42 120,78 114,78 114,118 78,118 78,78 72,78" fill="#C9A84C"/>
+    <polygon points="78,118 114,118 108,150 84,150" fill="#E8C96D" opacity="0.7"/>
+    <circle cx="96" cy="96" r="10" fill="#E8C96D"/>
+    <circle cx="96" cy="96" r="5" fill="#0A0800"/>
+  </svg>
+  <div>
+    <h1>CHRONOS</h1>
+    <div class="sub">Luxury Year Planner · Install Guide</div>
+  </div>
+</div>
+
+<!-- Features -->
+<div class="section">
+  <div class="section-title">Features</div>
+  <div class="feature-grid">
+    <div class="feature"><div class="feature-icon">◈</div><div class="feature-name">Year Overview</div></div>
+    <div class="feature"><div class="feature-icon">◉</div><div class="feature-name">Month Calendar</div></div>
+    <div class="feature"><div class="feature-icon">⬡</div><div class="feature-name">Week Timeline</div></div>
+    <div class="feature"><div class="feature-icon">◎</div><div class="feature-name">Day Planner</div></div>
+    <div class="feature"><div class="feature-icon">✦</div><div class="feature-name">Task Manager</div></div>
+    <div class="feature"><div class="feature-icon">◆</div><div class="feature-name">Analytics</div></div>
+    <div class="feature"><div class="feature-icon">🎯</div><div class="feature-name">Goals Tracker</div></div>
+    <div class="feature"><div class="feature-icon">🔥</div><div class="feature-name">Habit Streaks</div></div>
+    <div class="feature"><div class="feature-icon">⏱</div><div class="feature-name">Focus Timer</div></div>
+    <div class="feature"><div class="feature-icon">✎</div><div class="feature-name">Notes</div></div>
+  </div>
+</div>
+
+<!-- Android Install -->
+<div class="section">
+  <div class="section-title">📱 Android (Chrome)</div>
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-text">Open <strong>index.html</strong> in Chrome. You can serve it locally or host it on any server.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-text">Tap the <strong>⋮ menu</strong> (three dots) in the top-right corner of Chrome.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-text">Tap <strong>"Add to Home screen"</strong> or <strong>"Install app"</strong>.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-text">Tap <strong>Install</strong> in the confirmation dialog. Chronos will appear on your home screen as a full-screen app.</div>
+  </div>
+  <div class="note">✦ All data is stored locally on your device. Works fully offline after first load.</div>
+</div>
+
+<!-- iOS Install -->
+<div class="section">
+  <div class="section-title">🍎 iOS (Safari)</div>
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-text">Open <strong>index.html</strong> in <strong>Safari</strong> (not Chrome — iOS requires Safari for PWA installation).</div>
+  </div>
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-text">Tap the <strong>Share button</strong> <span class="badge">⎙ Share</span> at the bottom of the screen.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-text">Scroll down and tap <strong>"Add to Home Screen"</strong>.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-text">Tap <strong>Add</strong> in the top-right. Chronos will appear on your home screen with a full-screen experience.</div>
+  </div>
+</div>
+
+<!-- Desktop Install -->
+<div class="section">
+  <div class="section-title">💻 Desktop (Chrome / Edge)</div>
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-text">Open the app URL in Chrome or Edge.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-text">Look for the <strong>install icon</strong> <span class="badge">⊕</span> in the address bar (right side).</div>
+  </div>
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-text">Click it and select <strong>Install</strong>. The app opens in its own window, just like a native app.</div>
+  </div>
+</div>
+
+<!-- Local Serving -->
+<div class="section">
+  <div class="section-title">🖥 Serve Locally (Recommended)</div>
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-text">Make sure you have <strong>Python 3</strong> or <strong>Node.js</strong> installed.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-text">Open a terminal in the <strong>ChronosPlanner/</strong> folder and run:<br/><br/>
+      <span class="badge">Python</span> <code style="color:var(--gold-light);font-size:12px">python3 -m http.server 8080</code><br/><br/>
+      <span class="badge">Node</span> <code style="color:var(--gold-light);font-size:12px">npx serve .</code>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-text">Open <code style="color:var(--gold-light)">http://localhost:8080</code> in Chrome on your computer, or find your local IP (e.g. <code style="color:var(--gold-light)">http://192.168.1.x:8080</code>) to open on your phone.</div>
+  </div>
+  <div class="note">⚡ The Service Worker (sw.js) requires the app to be served over HTTP/HTTPS — not opened as a local file:// URL — for full PWA features and offline support.</div>
+</div>
+
+<a class="open-btn" href="index.html">Open Chronos Planner →</a>
+
+</body>
+</html>
